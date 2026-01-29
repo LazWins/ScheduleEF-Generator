@@ -1,0 +1,91 @@
+{
+  "mapping_name": "Standard Bankruptcy Intake Format",
+  "description": "Most common intake format used by small-medium bankruptcy firms",
+  "version": "1.0",
+  
+  "debtor_fields": {
+    "debtor_1_first_name": "Debtor_1_First_Name",
+    "debtor_1_middle_name": "Debtor_1_Middle_Name",
+    "debtor_1_last_name": "Debtor_1_Last_Name",
+    "debtor_2_first_name": "Debtor_2_First_Name",
+    "debtor_2_middle_name": "Debtor_2_Middle_Name",
+    "debtor_2_last_name": "Debtor_2_Last_Name",
+    "case_number": "Case_Number",
+    "district": "District"
+  },
+  
+  "creditor_fields": {
+    "creditor_name": "Creditor_Name",
+    "street_address": "Street_Address",
+    "city": "City",
+    "state": "State",
+    "zip_code": "ZIP",
+    "account_last_4": "Account_Last_4",
+    "total_claim": "Amount_Owed",
+    "debt_type": "Debt_Type",
+    "date_incurred": "Date_Incurred",
+    "who_incurred": "Who_Incurred"
+  },
+  
+  "optional_creditor_fields": {
+    "priority_amount": "Priority_Amount",
+    "nonpriority_amount": "Nonpriority_Amount",
+    "other_debt_description": "Other_Debt_Description",
+    "is_community_debt": "Is_Community_Debt",
+    "is_contingent": "Is_Contingent",
+    "is_unliquidated": "Is_Unliquidated",
+    "is_disputed": "Is_Disputed",
+    "subject_to_offset": "Subject_To_Offset"
+  },
+  
+  "debt_type_mappings": {
+    "Taxes": "taxes",
+    "Tax Debt": "taxes",
+    "IRS": "taxes",
+    "State Tax": "taxes",
+    "Domestic Support": "domestic_support",
+    "Child Support": "domestic_support",
+    "Alimony": "domestic_support",
+    "Credit Card": "other",
+    "Medical": "other",
+    "Medical Bill": "other",
+    "Student Loans": "student_loans",
+    "Student Loan": "student_loans",
+    "Utility": "other",
+    "Utility Bill": "other",
+    "Other": "other"
+  },
+  
+  "who_incurred_mappings": {
+    "Debtor 1 only": "debtor_1",
+    "Debtor 1": "debtor_1",
+    "Debtor 2 only": "debtor_2",
+    "Debtor 2": "debtor_2",
+    "Both debtors": "both",
+    "Debtor 1 and Debtor 2": "both",
+    "Joint": "both",
+    "Debtor 1 and another": "debtor_and_other",
+    "At least one debtor and another": "debtor_and_other"
+  },
+  
+  "boolean_mappings": {
+    "Yes": true,
+    "yes": true,
+    "Y": true,
+    "TRUE": true,
+    "1": true,
+    "No": false,
+    "no": false,
+    "N": false,
+    "FALSE": false,
+    "0": false,
+    "": false
+  },
+  
+  "notes": [
+    "This mapping supports the most common intake formats from small bankruptcy firms",
+    "Firms using Best Case, NextChapter, or similar software typically export in this format",
+    "Simple Excel templates from solo practitioners usually have fewer fields",
+    "The mapping wizard should auto-detect these column names and suggest mappings"
+  ]
+}

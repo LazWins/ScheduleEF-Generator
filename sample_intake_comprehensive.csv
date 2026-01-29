@@ -1,0 +1,21 @@
+Creditor_Name,Street_Address,City,State,ZIP,Account_Last_4,Total_Claim,Priority_Amount,Nonpriority_Amount,Debt_Type,Other_Debt_Description,Date_Incurred,Who_Incurred,Is_Community_Debt,Is_Contingent,Is_Unliquidated,Is_Disputed,Subject_To_Offset
+IRS,1111 Constitution Ave NW,Washington,DC,20224,5678,15234.50,15234.50,0.00,Taxes,,04/15/2023,Debtor 1 only,No,No,No,No,No
+State of Ohio - Dept of Taxation,30 E Broad St,Columbus,OH,43215,9012,3200.00,3200.00,0.00,Taxes,,10/01/2023,Debtor 1 only,No,No,No,No,No
+Susan Miller (ex-spouse),456 Maple Ave,Cleveland,OH,44118,0000,850.00,850.00,0.00,Domestic Support,,06/01/2024,Debtor 1 only,No,No,No,No,No
+Chase Bank,PO Box 15298,Wilmington,DE,19850-5298,4321,8567.32,0.00,8567.32,Credit Card,,01/15/2022,Debtor 1 only,No,No,No,No,No
+Capital One,PO Box 30285,Salt Lake City,UT,84130,8765,4200.15,0.00,4200.15,Credit Card,,06/20/2021,Debtor 1 and Debtor 2,Yes,No,No,No,No
+Discover Card,PO Box 6103,Carol Stream,IL,60197,2468,5800.00,0.00,5800.00,Credit Card,,03/10/2020,Debtor 1 only,No,No,No,No,No
+Synchrony Bank,PO Box 965036,Orlando,FL,32896,1357,2150.00,0.00,2150.00,Credit Card,,08/05/2021,Debtor 1 only,No,No,No,No,No
+American Express,PO Box 650448,Dallas,TX,75265,5555,3400.00,0.00,3400.00,Credit Card,,04/22/2021,Debtor 1 only,No,No,No,Yes,No
+Cleveland Clinic,9500 Euclid Ave,Cleveland,OH,44195,7890,12500.00,0.00,12500.00,Medical,,11/12/2022,Debtor 1 and Debtor 2,Yes,No,No,No,No
+University Hospitals,11100 Euclid Ave,Cleveland,OH,44106,3456,8900.50,0.00,8900.50,Medical,,02/28/2023,Debtor 1 only,No,No,No,No,No
+MetroHealth,2500 MetroHealth Dr,Cleveland,OH,44109,6543,4300.25,0.00,4300.25,Medical,,07/15/2022,Debtor 1 only,No,No,No,No,No
+Navient,PO Box 9635,Wilkes Barre,PA,18773,9999,45000.00,0.00,45000.00,Student Loans,,09/01/2015,Debtor 1 only,No,No,No,No,No
+Great Lakes Educational Loan Services,PO Box 7860,Madison,WI,53707,1111,28500.00,0.00,28500.00,Student Loans,,08/15/2014,Debtor 1 only,No,No,No,No,No
+Federal Student Aid,830 First St NE,Washington,DC,20002,2222,18000.00,0.00,18000.00,Student Loans,,06/01/2016,Debtor 1 only,No,No,No,No,No
+AT&T,PO Box 5014,Carol Stream,IL,60197,4444,450.75,0.00,450.75,Utility Bill,,12/10/2024,Debtor 1 and Debtor 2,Yes,No,No,No,No
+Dominion Energy Ohio,PO Box 2621,Akron,OH,44309,7777,320.00,0.00,320.00,Utility Bill,,01/05/2025,Debtor 1 and Debtor 2,Yes,No,No,No,No
+Verizon Wireless,PO Box 660108,Dallas,TX,75266,3333,280.00,0.00,280.00,Utility Bill,,12/15/2024,Debtor 1 only,No,No,No,No,No
+Wells Fargo Auto Finance,PO Box 5077,Carol Stream,IL,60197,6666,15000.00,0.00,15000.00,Deficiency on Repossessed Car,,09/20/2023,Debtor 1 only,No,No,No,No,No
+Progressive Insurance,PO Box 89,Mayfield Village,OH,44143,8888,1200.00,0.00,1200.00,Other,Unpaid insurance premium,11/30/2024,Debtor 1 and Debtor 2,Yes,No,No,No,No
+Joe's Garage,789 Main St,Cleveland,OH,44102,0001,650.00,0.00,650.00,Other,Auto repair,10/05/2024,Debtor 1 only,No,No,No,No,No
